@@ -2,7 +2,7 @@ export const thumbnailOptions = [
   {
     href: '/fabric',
     title: 'FABRIC™',
-    image: 'Dennis-Portfolio/images/hlz36eeb3ddfvqt9tex9',
+    image: '/Image2.jpeg',
   },
   {
     href: '/aanstekelijk',
